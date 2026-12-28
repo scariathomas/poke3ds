@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer shadow / base circle -->
+    <path
+        android:fillColor="#1A1C24"
+        android:pathData="M54,14 A40,40 0 1,1 53.99,14 Z" />
+    <!-- Top half crimson -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M18,54 A36,36 0 0,1 90,54 Z" />
+    <!-- Top highlight arc -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M24,46 A32,26 0 0,1 74,26 A30,30 0 0,0 24,46 Z" />
+    <!-- Bottom half pearl white -->
+    <path
+        android:fillColor="#F5F7FA"
+        android:pathData="M18,54 A36,36 0 0,0 90,54 Z" />
+    <!-- Center dark band -->
+    <path
+        android:fillColor="#1A1C24"
+        android:pathData="M16,50 L92,50 L92,58 L16,58 Z" />
+    <!-- Outer button ring -->
+    <path
+        android:fillColor="#1A1C24"
+        android:pathData="M54,40 A14,14 0 1,1 53.99,40 Z" />
+    <!-- Inner button white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44.5 A9.5,9.5 0 1,1 53.99,44.5 Z" />
+    <!-- Subtle cyan 3DS glow dot -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M54,48.5 A5.5,5.5 0 1,1 53.99,48.5 Z" />
+</vector>

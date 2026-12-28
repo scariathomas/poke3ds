@@ -1,0 +1,604 @@
+{
+  "1": [
+    {
+      "species": 64,
+      "toSpecies": 65,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 67,
+      "toSpecies": 68,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 75,
+      "toSpecies": 76,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 93,
+      "toSpecies": 94,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    }
+  ],
+  "2": [
+    {
+      "species": 61,
+      "toSpecies": 186,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 76,
+      "requiredItemName": "King's Rock"
+    },
+    {
+      "species": 64,
+      "toSpecies": 65,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 67,
+      "toSpecies": 68,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 75,
+      "toSpecies": 76,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 79,
+      "toSpecies": 199,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 76,
+      "requiredItemName": "King's Rock"
+    },
+    {
+      "species": 93,
+      "toSpecies": 94,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 95,
+      "toSpecies": 208,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 143,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 117,
+      "toSpecies": 230,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 144,
+      "requiredItemName": "Dragon Scale"
+    },
+    {
+      "species": 123,
+      "toSpecies": 212,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 143,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 137,
+      "toSpecies": 233,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 172,
+      "requiredItemName": "Up-Grade"
+    }
+  ],
+  "6": [
+    {
+      "species": 61,
+      "toSpecies": 186,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 221,
+      "requiredItemName": "King\u2019s Rock"
+    },
+    {
+      "species": 64,
+      "toSpecies": 65,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 67,
+      "toSpecies": 68,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 75,
+      "toSpecies": 76,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 79,
+      "toSpecies": 199,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 221,
+      "requiredItemName": "King\u2019s Rock"
+    },
+    {
+      "species": 93,
+      "toSpecies": 94,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 95,
+      "toSpecies": 208,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 233,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 112,
+      "toSpecies": 464,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 321,
+      "requiredItemName": "Protector"
+    },
+    {
+      "species": 117,
+      "toSpecies": 230,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 235,
+      "requiredItemName": "Dragon Scale"
+    },
+    {
+      "species": 123,
+      "toSpecies": 212,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 233,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 125,
+      "toSpecies": 466,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 322,
+      "requiredItemName": "Electirizer"
+    },
+    {
+      "species": 126,
+      "toSpecies": 467,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 323,
+      "requiredItemName": "Magmarizer"
+    },
+    {
+      "species": 137,
+      "toSpecies": 233,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 252,
+      "requiredItemName": "Upgrade"
+    },
+    {
+      "species": 233,
+      "toSpecies": 474,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 324,
+      "requiredItemName": "Dubious Disc"
+    },
+    {
+      "species": 349,
+      "toSpecies": 350,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 537,
+      "requiredItemName": "Prism Scale"
+    },
+    {
+      "species": 356,
+      "toSpecies": 477,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 325,
+      "requiredItemName": "Reaper Cloth"
+    },
+    {
+      "species": 366,
+      "toSpecies": 367,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 226,
+      "requiredItemName": "Deep Sea Tooth"
+    },
+    {
+      "species": 366,
+      "toSpecies": 368,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 227,
+      "requiredItemName": "Deep Sea Scale"
+    },
+    {
+      "species": 525,
+      "toSpecies": 526,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 533,
+      "toSpecies": 534,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 588,
+      "toSpecies": 589,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeShelmetKarrablast",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 616,
+      "toSpecies": 617,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeShelmetKarrablast",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 682,
+      "toSpecies": 683,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 647,
+      "requiredItemName": "Sachet"
+    },
+    {
+      "species": 684,
+      "toSpecies": 685,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 646,
+      "requiredItemName": "Whipped Dream"
+    },
+    {
+      "species": 708,
+      "toSpecies": 709,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 710,
+      "toSpecies": 711,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    }
+  ],
+  "7": [
+    {
+      "species": 61,
+      "toSpecies": 186,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 221,
+      "requiredItemName": "King\u2019s Rock"
+    },
+    {
+      "species": 64,
+      "toSpecies": 65,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 67,
+      "toSpecies": 68,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 75,
+      "toSpecies": 76,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 79,
+      "toSpecies": 199,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 221,
+      "requiredItemName": "King\u2019s Rock"
+    },
+    {
+      "species": 93,
+      "toSpecies": 94,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 95,
+      "toSpecies": 208,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 233,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 112,
+      "toSpecies": 464,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 321,
+      "requiredItemName": "Protector"
+    },
+    {
+      "species": 117,
+      "toSpecies": 230,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 235,
+      "requiredItemName": "Dragon Scale"
+    },
+    {
+      "species": 123,
+      "toSpecies": 212,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 233,
+      "requiredItemName": "Metal Coat"
+    },
+    {
+      "species": 125,
+      "toSpecies": 466,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 322,
+      "requiredItemName": "Electirizer"
+    },
+    {
+      "species": 126,
+      "toSpecies": 467,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 323,
+      "requiredItemName": "Magmarizer"
+    },
+    {
+      "species": 137,
+      "toSpecies": 233,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 252,
+      "requiredItemName": "Upgrade"
+    },
+    {
+      "species": 233,
+      "toSpecies": 474,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 324,
+      "requiredItemName": "Dubious Disc"
+    },
+    {
+      "species": 349,
+      "toSpecies": 350,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 537,
+      "requiredItemName": "Prism Scale"
+    },
+    {
+      "species": 356,
+      "toSpecies": 477,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 325,
+      "requiredItemName": "Reaper Cloth"
+    },
+    {
+      "species": 366,
+      "toSpecies": 367,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 226,
+      "requiredItemName": "Deep Sea Tooth"
+    },
+    {
+      "species": 366,
+      "toSpecies": 368,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 227,
+      "requiredItemName": "Deep Sea Scale"
+    },
+    {
+      "species": 525,
+      "toSpecies": 526,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 533,
+      "toSpecies": 534,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 588,
+      "toSpecies": 589,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeShelmetKarrablast",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 616,
+      "toSpecies": 617,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeShelmetKarrablast",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 682,
+      "toSpecies": 683,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 647,
+      "requiredItemName": "Sachet"
+    },
+    {
+      "species": 684,
+      "toSpecies": 685,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "TradeHeldItem",
+      "requiredItem": 646,
+      "requiredItemName": "Whipped Dream"
+    },
+    {
+      "species": 708,
+      "toSpecies": 709,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    },
+    {
+      "species": 710,
+      "toSpecies": 711,
+      "toForm": 0,
+      "keepForm": true,
+      "method": "Trade",
+      "requiredItem": 0,
+      "requiredItemName": ""
+    }
+  ]
+}
